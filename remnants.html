@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Остатки звёзд</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .note-card {
+            background: rgba(10, 16, 33, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            padding: 18px;
+            margin-bottom: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="wrap">
+            <div>
+                <h1 data-lang="ru">Остатки звёзд</h1>
+                <h1 data-lang="kz" style="display: none;">Жұлдыз қалдықтары</h1>
+                <p data-lang="ru">Строение и физические процессы в плотных звёздных ядрах</p>
+                <p data-lang="kz" style="display: none;">Тығыз жұлдыз ядроларындағы құрылым және физикалық процестер</p>
+            </div>
+            <div class="lang-box">
+                <button type="button" class="lang-btn active" onclick="setLang('ru')">RU</button>
+                <button type="button" class="lang-btn" onclick="setLang('kz')">KZ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="menu">
+        <div class="wrap">
+            <a href="index.html" data-lang="ru">Главная</a>
+            <a href="index.html" data-lang="kz" style="display: none;">Басты бет</a>
+
+            <a href="remnants.html" class="now" data-lang="ru">Остатки звёзд</a>
+            <a href="remnants.html" class="now" data-lang="kz" style="display: none;">Жұлдыз қалдықтары</a>
+
+            <a href="formulas.html" data-lang="ru">Формулы (7–12)</a>
+            <a href="formulas.html" data-lang="kz" style="display: none;">Формулалар (7–12)</a>
+        </div>
+    </div>
+
+    <div class="content">
+        <div class="wrap">
+            <div class="block">
+                <h2 data-lang="ru">Три состояния звёздных остатков</h2>
+                <h2 data-lang="kz" style="display: none;">Жұлдыз қалдықтарының үш күйі</h2>
+
+                <div class="note-card">
+                    <h3 data-lang="ru">Белые карлики и предел Чандрасекара</h3>
+                    <h3 data-lang="kz" style="display: none;">Ақ ергежейлілер және Чандрасекар шегі</h3>
+                    <p align="justify" data-lang="ru">
+                        В недрах белого карлика вещество сжато настолько, что электроны подчиняются квантовому принципу Паули и создают <b>давление вырожденного газа</b>. Когда масса приближается к ~1,44 массы Солнца, электронное давление перестаёт сдерживать гравитацию.
+                    </p>
+                    <p align="justify" data-lang="kz" style="display: none;">
+                        Ақ ергежейлі қойнауында зат соншалықты тығыз сығылғандықтан, электрондар Паули принципіне бағынып, <b>азғындалған газ қысымын</b> тудырады. Масса ~1,44 Күн массасына жақындағанда электрондық қысым гравитацияны ұстап тұра алмайды.
+                    </p>
+                </div>
+
+                <div class="note-card">
+                    <h3 data-lang="ru">Нейтронные звёзды и пульсары</h3>
+                    <h3 data-lang="kz" style="display: none;">Нейтрондық жұлдыздар және пульсарлар</h3>
+                    <p align="justify" data-lang="ru">
+                        При коллапсе массивного ядра протоны и электроны превращаются в нейтроны. Из-за сохранения момента импульса звезда вращается быстро, а её магнитное поле усиливается. Если пучок излучения пересекает луч зрения наблюдателя, фиксируются периодические всплески — <u>пульсар</u>.
+                    </p>
+                    <p align="justify" data-lang="kz" style="display: none;">
+                        Ауыр ядро коллапсы кезінде протондар мен электрондар нейтрондарға айналады. Импульс моменті сақталатындықтан жұлдыз жылдам айналады және магнит өрісі күшейеді. Сәуле шоғы бақылаушы бағытынан өткенде периодты импульстер тіркеледі — бұл <u>пульсар</u>.
+                    </p>
+                </div>
+
+                <div class="note-card">
+                    <h3 data-lang="ru">Чёрные дыры и горизонт событий</h3>
+                    <h3 data-lang="kz" style="display: none;">Қара құрлықтар және оқиғалар көкжиегі</h3>
+                    <p align="justify" data-lang="ru">
+                        Вокруг чёрной дыры существует граница — горизонт событий. Вблизи него пространство-время сильно искривлено, а свет и сигналы от падающего вещества испытывают сильное гравитационное красное смещение.
+                    </p>
+                    <p align="justify" data-lang="kz" style="display: none;">
+                        Қара құрлықтың айналасында оқиғалар көкжиегі деп аталатын шекара бар. Оған жақын маңда кеңістік-уақыт қатты қисайып, жарық пен сигналдарда гравитациялық қызыл ығысу байқалады.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function setLang(code) {
+            document.querySelectorAll(".lang-btn").forEach(b => {
+                b.classList.toggle("active", b.textContent.toLowerCase() === code);
+            });
+            document.querySelectorAll("[data-lang]").forEach(item => {
+                item.style.display = (item.getAttribute("data-lang") === code) ? "" : "none";
+            });
+        }
+    </script>
+
+</body>
+</html>

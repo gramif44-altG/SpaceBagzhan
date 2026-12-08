@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Кладбище звёзд</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .star-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+            background: rgba(3, 6, 14, 0.9);
+        }
+        .star-table th,
+        .star-table td {
+            padding: 10px 12px;
+            color: #e2e8f0;
+        }
+        .star-table th {
+            background: #17223b;
+            color: #fbbf24;
+            text-align: left;
+        }
+        .sound-bar {
+            margin-top: 16px;
+            padding: 12px 14px;
+            background: rgba(10, 16, 33, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="wrap">
+            <div>
+                <h1 data-lang="ru">Кладбище звёзд</h1>
+                <h1 data-lang="kz" style="display: none;">Жұлдыздар зираты</h1>
+                <p data-lang="ru">Финал звёздной жизни, гравитация и физические законы</p>
+                <p data-lang="kz" style="display: none;">Жұлдыз өмірінің соңы, гравитация және физика заңдары</p>
+            </div>
+            <div class="lang-box">
+                <button type="button" class="lang-btn active" onclick="setLang('ru')">RU</button>
+                <button type="button" class="lang-btn" onclick="setLang('kz')">KZ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="menu">
+        <div class="wrap">
+            <a href="index.html" class="now" data-lang="ru">Главная</a>
+            <a href="index.html" class="now" data-lang="kz" style="display: none;">Басты бет</a>
+
+            <a href="remnants.html" data-lang="ru">Остатки звёзд</a>
+            <a href="remnants.html" data-lang="kz" style="display: none;">Жұлдыз қалдықтары</a>
+
+            <a href="formulas.html" data-lang="ru">Формулы (7–12)</a>
+            <a href="formulas.html" data-lang="kz" style="display: none;">Формулалар (7–12)</a>
+        </div>
+    </div>
+
+    <div class="content">
+        <div class="wrap">
+
+            <div class="block">
+                <h2 data-lang="ru">Судьба звезды после истощения топлива</h2>
+                <h2 data-lang="kz" style="display: none;">Отын таусылғаннан кейінгі жұлдыз тағдыры</h2>
+
+                <p class="text-lead" align="justify" data-lang="ru">
+                    Пока внутри звезды идут термоядерные реакции, <b>гравитационное сжатие</b> уравновешивается давлением горячего вещества. Когда топливо заканчивается, ядро сжимается, и судьбу остатка определяет масса: <i>белый карлик</i> удерживает квантовое давление электронов, <u>нейтронная звезда</u> состоит в основном из нейтронов, а при ещё большей массе формируется <i>чёрная дыра</i> с горизонтом событий.
+                </p>
+                <p class="text-lead" align="justify" data-lang="kz" style="display: none;">
+                    Жұлдыз ішінде термоядролық реакциялар жүрген кезде <b>гравитациялық сығылу</b> ыстық заттың қысымымен теңгеріледі. Отын біткенде ядро сығылып, қалдықтың тағдырын масса анықтайды: <i>ақ ергежейліні</i> электрондардың кванттық қысымы ұстап тұрады, <u>нейтрондық жұлдыз</u> негізінен нейтрондардан құралады, ал масса одан да үлкен болса, оқиғалар көкжиегі бар <i>қара құрлық</i> түзіледі.
+                </p>
+
+                <div class="strip-list">
+                    <div class="strip-item">
+                        <h3 data-lang="ru">Белый карлик</h3>
+                        <h3 data-lang="kz" style="display: none;">Ақ ергежейлі</h3>
+                        <p data-lang="ru">Плотный остаток звезды умеренной массы. Сжимается до размеров планеты при массе порядка солнечной и постепенно остывает.</p>
+                        <p data-lang="kz" style="display: none;">Орташа массалы жұлдыздың тығыз қалдығы. Күн массасындай кезде планета көлеміне дейін сығылып, біртіндеп суиды.</p>
+                    </div>
+                    <div class="strip-item">
+                        <h3 data-lang="ru">Нейтронная звезда</h3>
+                        <h3 data-lang="kz" style="display: none;">Нейтрондық жұлдыз</h3>
+                        <p data-lang="ru">Объект диаметром около 20 км с колоссальной плотностью, быстрым вращением и сильным магнитным полем.</p>
+                        <p data-lang="kz" style="display: none;">Диаметрі шамамен 20 км болатын, тығыздығы өте жоғары, жылдам айналатын және күшті магнит өрісі бар нысан.</p>
+                    </div>
+                    <div class="strip-item">
+                        <h3 data-lang="ru">Чёрная дыра</h3>
+                        <h3 data-lang="kz" style="display: none;">Қара құрлық</h3>
+                        <p data-lang="ru">Область сильной гравитации, где вторая космическая скорость внутри горизонта событий превышает скорость света.</p>
+                        <p data-lang="kz" style="display: none;">Оқиғалар көкжиегінің ішінде екінші ғарыштық жылдамдық жарық жылдамдығынан асатын күшті гравитация аймағы.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="block">
+                <h2 data-lang="ru">Сравнение финальных стадий</h2>
+                <h2 data-lang="kz" style="display: none;">Соңғы кезеңдерді салыстыру</h2>
+
+                <table class="star-table" border="1" data-lang="ru">
+                    <caption><b>Параметры компактных объектов</b></caption>
+                    <tr>
+                        <th>Объект</th>
+                        <th>Радиус</th>
+                        <th>Механизм равновесия</th>
+                        <th>Особенность</th>
+                    </tr>
+                    <tr>
+                        <td><b>Белый карлик</b></td>
+                        <td>~6 000–10 000 км</td>
+                        <td rowspan="2">Давление вырожденного газа против тяготения</td>
+                        <td>Медленное остывание без термоядерного синтеза</td>
+                    </tr>
+                    <tr>
+                        <td><b>Нейтронная звезда</b></td>
+                        <td>~10–12 км</td>
+                        <td>Сверхвысокая плотность и импульсное излучение</td>
+                    </tr>
+                    <tr>
+                        <td><b>Чёрная дыра</b></td>
+                        <td>Радиус Шварцшильда</td>
+                        <td colspan="2" align="center"><i>Горизонт событий и сильное искривление пространства-времени</i></td>
+                    </tr>
+                </table>
+
+                <table class="star-table" border="1" data-lang="kz" style="display: none;">
+                    <caption><b>Ықшам нысандар параметрлері</b></caption>
+                    <tr>
+                        <th>Нысан</th>
+                        <th>Радиусы</th>
+                        <th>Тепе-теңдік механизмі</th>
+                        <th>Ерекшелігі</th>
+                    </tr>
+                    <tr>
+                        <td><b>Ақ ергежейлі</b></td>
+                        <td>~6 000–10 000 км</td>
+                        <td rowspan="2">Тартылысқа қарсы азғындалған газ қысымы</td>
+                        <td>Термоядролық синтезсіз баяу суу</td>
+                    </tr>
+                    <tr>
+                        <td><b>Нейтрондық жұлдыз</b></td>
+                        <td>~10–12 км</td>
+                        <td>Аса жоғары тығыздық және импульстік сәулелену</td>
+                    </tr>
+                    <tr>
+                        <td><b>Қара құрлық</b></td>
+                        <td>Шварцшильд радиусы</td>
+                        <td colspan="2" align="center"><i>Оқиғалар көкжиегі және кеңістік-уақыттың күшті қисаюы</i></td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="block">
+                <h2 data-lang="ru">Звёздное небо и космос</h2>
+                <h2 data-lang="kz" style="display: none;">Жұлдызды аспан және ғарыш</h2>
+
+                <div class="media-pair">
+                    <div class="media-slot">
+                        <img src="https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?auto=format&fit=crop&w=1000&q=80" alt="Звёздное небо">
+                        <p align="center" data-lang="ru"><b>Звёздные поля в глубоком космосе</b></p>
+                        <p align="center" data-lang="kz" style="display: none;"><b>Терең ғарыштағы жұлдызды өрістер</b></p>
+                    </div>
+                    <div class="media-slot">
+                        <video controls preload="metadata">
+                            <source src="stars.mp4" type="video/mp4">
+                        </video>
+                        <p align="center" data-lang="ru"><b>Видео о звёздах</b></p>
+                        <p align="center" data-lang="kz" style="display: none;"><b>Жұлдыздар туралы бейне</b></p>
+                    </div>
+                </div>
+
+                <div class="sound-bar">
+                    <p style="margin-bottom: 6px;" data-lang="ru"><b>Звук:</b></p>
+                    <p style="margin-bottom: 6px; display: none;" data-lang="kz"><b>Дыбыс:</b></p>
+                    <audio controls preload="metadata" style="width: 100%;">
+                        <source src="ambient.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        function setLang(code) {
+            document.querySelectorAll(".lang-btn").forEach(b => {
+                b.classList.toggle("active", b.textContent.toLowerCase() === code);
+            });
+            document.querySelectorAll("[data-lang]").forEach(item => {
+                item.style.display = (item.getAttribute("data-lang") === code) ? "" : "none";
+            });
+        }
+    </script>
+
+</body>
+</html>
